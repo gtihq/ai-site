@@ -1,0 +1,19 @@
+﻿# ai.gti.dev
+
+> Pesquisa independente em IA da GTI: modelos de pesos abertos, skills, MCP e o mÃ©todo de treino com dados rastreados Ã  fonte. Conteúdo em portuguÃªs em / e inglÃªs em /en/.
+
+## PÃ¡ginas
+
+- /: visÃ£o geral do trabalho â€” manifesto de procedÃªncia de dados, modelos publicados e mÃ©todo de treino.
+- /en/: a mesma visÃ£o geral em inglÃªs.
+- /cliche-sans/: demo do ClichÃª Sans, fonte que sublinha clichÃªs de IA enquanto o usuÃ¡rio digita, em portuguÃªs e inglÃªs. O detector vai destilado dentro da fonte; cÃ³digo e pesos em https://github.com/gtihq/cliche-sans.
+
+## Modelos publicados
+
+- omniglide (https://huggingface.co/gtihq/omniglide): geraÃ§Ã£o de texto para digitaÃ§Ã£o por gesto em teclado Android, pt-BR e inglÃªs, pesos abertos.
+- omnivox-lite (https://huggingface.co/gtihq/omnivox-lite): reconhecimento de fala local (Whisper base) com correÃ§Ã£o offline, pesos abertos.
+- cliche-sans (https://github.com/gtihq/cliche-sans): fonte OpenType com regras GSUB de marcaÃ§Ã£o e scorer de passagem destilado em pesos inteiros, pt-BR e inglÃªs.
+
+## PolÃ­tica de dados
+
+Todo exemplo de treino tem fonte e permissÃ£o registradas. ConteÃºdo raspado sem permissÃ£o nÃ£o entra em treino. Modelos refinam bases existentes em vez de treinar do zero quando possÃ­vel.

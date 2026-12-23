@@ -84,6 +84,13 @@ const server = createServer((req, res) => {
     return;
   }
   if (existsSync(target) && statSync(target).isDirectory()) {
+    // Canonical URLs keep the trailing slash; redirect instead of serving
+    // the index under two addresses.
+    if (!pathname.endsWith('/')) {
+      res.writeHead(308, { Location: `${pathname}/` });
+      res.end();
+      return;
+    }
     const indexFile = join(target, 'index.html');
     if (existsSync(indexFile)) {
       sendFile(res, indexFile);
@@ -91,13 +98,9 @@ const server = createServer((req, res) => {
     }
   }
 
-  const fallback = join(root, 'index.html');
-  if (existsSync(fallback)) {
-    sendFile(res, fallback);
-    return;
-  }
-
-  sendText(res, 404, 'Build the site first: npm run build');
+  // Unknown paths are a real 404: the site is plain multi-page static and
+  // never serves the homepage as a fallback.
+  sendText(res, 404, 'Not found');
 });
 
 server.listen(port, host, () => {
