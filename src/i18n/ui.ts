@@ -9,7 +9,7 @@ const pt = {
   },
   nav: {
     included: 'Incluído',
-    models: 'Modelos',
+    models: 'Modelos e fontes',
     method: 'Método',
     updates: 'Atualizações',
     github: 'GitHub',
@@ -48,15 +48,21 @@ const pt = {
     ],
   },
   models: {
-    eyebrow: 'modelos',
+    eyebrow: 'modelos e fontes',
     title: 'Pesos abertos, sempre.',
-    intro: 'Dois modelos no Hugging Face, todos sob licença MIT. Feitos para rodar no dispositivo, sem rede.',
+    intro: 'Dois modelos no Hugging Face e uma fonte no GitHub, todos de pesos abertos. Feitos para rodar perto de quem usa, sem rede.',
     items: [
       {
         name: 'omniglide',
         href: 'https://huggingface.co/gtihq/omniglide',
         task: 'geração de texto',
         note: 'digitação por gesto em teclado Android, em português e inglês, com dados de HeliBoard e FUTO. Cerca de 2 MB.',
+      },
+      {
+        name: 'cliche-sans',
+        href: 'https://github.com/gtihq/cliche-sans',
+        task: 'fonte',
+        note: 'fonte que sublinha clichês de IA enquanto você digita, em português e inglês. O detector vai destilado dentro da própria fonte, com editor offline incluso. Demo em /cliche-sans. Cerca de 600 KB.',
       },
       {
         name: 'omnivox-lite',
@@ -143,15 +149,21 @@ const en: typeof pt = {
     ],
   },
   models: {
-    eyebrow: 'models',
+    eyebrow: 'models and fonts',
     title: 'Open weights, always.',
-    intro: 'Two models on Hugging Face, all under MIT. Built to run on device, with no network calls.',
+    intro: 'Two models on Hugging Face and a font on GitHub, all open weights. Built to run close to the user, with no network calls.',
     items: [
       {
         name: 'omniglide',
         href: 'https://huggingface.co/gtihq/omniglide',
         task: 'text generation',
         note: 'gesture typing for an Android keyboard in Portuguese and English, trained on HeliBoard and FUTO traces. About 2 MB.',
+      },
+      {
+        name: 'cliche-sans',
+        href: 'https://github.com/gtihq/cliche-sans',
+        task: 'font',
+        note: 'a font that underlines AI clichés while you type, in Portuguese and English. The detector is distilled into the font itself, offline editor included. Demo at /cliche-sans. About 600 KB.',
       },
       {
         name: 'omnivox-lite',
