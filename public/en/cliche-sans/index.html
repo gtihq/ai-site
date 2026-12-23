@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<base href="/cliche-sans/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A font that underlines AI clichés while you type, in Portuguese, English and Spanish. Detector distilled into the font, offline editor included. Try the demo without installing anything.">
+<link rel="canonical" href="https://ai.gti.dev/en/cliche-sans/">
+<link rel="alternate" hreflang="pt-BR" href="https://ai.gti.dev/cliche-sans/">
+<link rel="alternate" hreflang="en" href="https://ai.gti.dev/en/cliche-sans/">
+<link rel="alternate" hreflang="es" href="https://ai.gti.dev/es/cliche-sans/">
+<meta property="og:title" content="Clichê Sans — the font that marks AI clichés">
+<meta property="og:description" content="A font that underlines AI clichés while you type, in Portuguese, English and Spanish. Detector distilled into the font, offline editor included. Try the demo without installing anything.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai.gti.dev/en/cliche-sans/">
+<meta property="og:image" content="https://ai.gti.dev/cliche-sans/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="GTI AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clichê Sans — the font that marks AI clichés">
+<meta name="twitter:description" content="A font that underlines AI clichés while you type, in Portuguese, English and Spanish. Detector distilled into the font, offline editor included. Try the demo without installing anything.">
+<meta name="twitter:image" content="https://ai.gti.dev/cliche-sans/og.png">
+<meta property="og:title" content="Clichê Sans — a fonte que sublinha clichês de IA">
+<meta property="og:description" content="Sublinha clichês de IA enquanto você digita, em português e inglês. Detector destilado dentro da fonte, editor offline incluso.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai.gti.dev/cliche-sans/">
+<meta property="og:image" content="https://ai.gti.dev/cliche-sans/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="GTI AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clichê Sans — a fonte que sublinha clichês de IA">
+<meta name="twitter:description" content="Sublinha clichês de IA enquanto você digita, em português e inglês. Detector destilado dentro da fonte.">
+<meta name="twitter:image" content="https://ai.gti.dev/cliche-sans/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Clichê Sans","applicationCategory":"DesignApplication","operatingSystem":"Any","description":"Fonte que sublinha clichês de IA enquanto o usuário digita, em português e inglês, com detector destilado na própria fonte.","url":"https://ai.gti.dev/cliche-sans/","downloadUrl":"https://github.com/gtihq/cliche-sans","license":"https://openfontlicense.org/","author":{"@type":"Organization","name":"GTI","url":"https://ai.gti.dev/"}}
+</script>
+<title>Clichê Sans — Experimente a fonte</title>
+<style>
+@font-face{font-family:Cliche;src:url(ClicheSans-EN.woff2)}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(24px,6vw,76px) 6vw;max-width:1200px;background:#f7f7fa;color:#191917;font:16px/1.5 Arial,sans-serif}
+header,nav,footer,label,a{display:flex;align-items:center}
+header,nav,footer{justify-content:space-between;gap:12px}
+h1{margin:0;font-size:clamp(32px,6vw,76px);line-height:1;letter-spacing:-.075em}
+h1 span{text-decoration:underline wavy #fa2b40 .055em;text-underline-offset:.07em;text-decoration-skip-ink:none}
+a{color:inherit;text-decoration:none;gap:9px}
+header a{padding:12px 20px;background:#1f53ef;color:white;border-radius:36px;font-size:15px}
+header a.back{padding:0;background:none;color:#595853;font-size:13px;gap:6px}
+header a.back:hover{background:none;color:#191917}
+.lang{font:11px Arial,sans-serif;background:#eeede9;color:#595853;border-radius:9px;padding:1px 7px;margin-left:6px}
+header a:hover{background:#133496}
+p{margin:28px 0 45px;color:#595853;font-size:clamp(16px,2vw,20px);letter-spacing:-.025em}
+main{background:white;padding:clamp(19px,4vw,50px);box-shadow:0 4px 26px #40392608,0 1px 4px #3026070a;border-radius:18px}
+nav{flex-wrap:wrap}
+button,label,footer{font:14px Arial,sans-serif;color:#5c5a54}
+button,label{cursor:pointer}
+button{background:transparent;border:0;padding:9px 14px;border-radius:22px}
+button:hover{background:#f6f5f2}
+button[aria-pressed=true]{background:#eeede9;color:#191917}
+label{gap:8px}
+input{appearance:none;width:34px;height:20px;margin:0;border-radius:16px;background:#aaa;cursor:pointer;padding:3px}
+input:before{display:block;content:'';width:14px;height:14px;background:white;border-radius:50%}
+input:checked{background:#ed3625}
+input:checked:before{transform:translateX(14px)}
+#editor{font:17px/1.65 Cliche,sans-serif;font-kerning:normal;min-height:15em;margin:36px 0 24px;overflow-wrap:anywhere;white-space:pre-wrap;caret-color:#ed3625;outline:0}
+#editor:empty:before{content:attr(data-hint);color:#aaa}
+main:has(input:not(:checked)) #editor{font-feature-settings:"calt" 0}
+footer{line-height:1.5;flex-wrap:wrap}
+select{font:inherit;color:#191917;border:1px solid #dddcd8;border-radius:8px;padding:6px;background:white}
+small{display:block;color:#5c5a54;margin-top:8px}
+small a{display:inline;text-decoration:underline;text-underline-offset:3px}
+footer button{padding-right:0;white-space:nowrap}
+body>footer{margin-top:22px}
+footer a{text-decoration:underline;text-underline-offset:3px}
+.back{font:13px Arial,sans-serif;color:#595853;text-decoration:none}
+@media(max-width:600px){header a{padding:9px 13px;font-size:13px}p{margin:20px 0 25px}button{padding:8px 9px}nav{gap:16px}#editor{margin:22px 0}footer,button,label{font-size:13px}body>footer{align-items:flex-start}footer a{white-space:nowrap}}
+summary{width:fit-content;cursor:pointer;color:#1746c7;font-weight:600}
+details{margin:28px 0 12px}
+#editor:focus-visible{outline:2px solid #1f53ef;outline-offset:6px;border-radius:5px}
+@media(max-width:450px){body{padding:24px 4vw}#examples{display:flex;flex-wrap:wrap}#examples button{padding:8px}h1{font-size:29px}}
+</style>
+<header><a href="/en/" class="back"><span class="lang">en</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3m0 0 4-4M3 8l4 4"/></svg>ai.gti.dev</a><h1><span>Clichê</span> Sans</h1><a href="https://raw.githubusercontent.com/gtihq/cliche-sans/main/dist/ClicheSans.ttf" download><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1v10m-4-4 4 4 4-4M1 11v4h14v-4"/></svg>Download TTF</a></header>
+<p>A font that underlines AI clichés while you type. Edit the note below.</p>
+<main>
+<nav><div id="examples"><button>Note</button><button>Email</button><button>Social</button><button>Tech</button></div>
+<label><input type="checkbox" checked>Underlines</label></nav>
+<div id="editor" contenteditable="plaintext-only" role="textbox" aria-label="Experimente a Clichê Sans" aria-multiline="true" spellcheck="false" data-hint="Type or paste your text here…"></div>
+<footer><label>Verificar com <select id="model"><option value="rank">Font</option><option value="font">Font · sensitive</option><option value="conservative">Font · conservative</option></select></label><output aria-live="polite">Paste 45+ words for a style check.</output><button id="erase">Clear text</button></footer>
+</main>
+<footer><span>Style cues can't prove authorship. <span id="risk"></span></span><a href="ClicheSans-EN.woff2" download>Download WOFF2</a><a href="https://github.com/gtihq/cliche-sans">Code and font on GitHub</a></footer>
+<small>Passage scorer distilled over a labeled Brazilian Portuguese corpus. Everything runs offline. Only the font controls underlines.</small>
+<details>
+<summary>How the check works</summary>
+<small>The editor measures, locally, the width difference of a hidden copy of your text with the stylistic set on and off. The learned weight of each character sequence adds up to a score, compared against the chosen mode's cutoff. The check covers the first 160 words of texts with 45 words or more. A score can disagree with the underlines: they mark phrases, the score measures the tone of the whole passage.</small>
+</details>
+<script>
+const samples = [
+  "Dear customer,
+In today's increasingly connected world, your feedback is essential to our continuous improvement. It's worth noting that we listen carefully to every piece of feedback.",
+  "Hi Sam,
+I hope this email finds you well. I'm reaching out to align on next steps. It's not just a matter of deadline, it's a matter of quality. I remain at your disposal and look forward to your reply.",
+  "The truth is that nobody tells you this.
+Get ready: the trick is in the details. It's no exaggeration to say that three months of consistency beat three years of intention.",
+  "In this guide, we'll explore how to structure an end-to-end data project. In an ever-changing landscape, actionable insights and data-driven decisions make all the difference. Supercharge your results with a holistic approach that integrates people, processes, and technology.",
+]
+const box = document.querySelector('#editor')
+const buttons = [...document.querySelectorAll('#examples button')]
+const meter = document.createElement('span')
+meter.style.cssText = "position:fixed;top:0;left:0;visibility:hidden;white-space:pre;font:2048px/1 Cliche;font-kerning:none;pointer-events:none"
+document.body.append(meter)
+function cleanPassage(input) {
+  return input.trim().split(/\s+/,160).join(' ').replaceAll('’', "'").replaceAll('\\n',' ').replace(/[0-9]+/g,'0').replace(/[^\p{L}0 ,.'?!:;-]+/gu,' ').replace(/ +/g,' ').trim()
+}
+const rankCutoff = 9115
+const fontCutoff = 5767
+const conservativeCutoff = 13953
+function scoreDocument(text, feature='ss01') {
+  text = ' ' + text + ' '
+  meter.textContent = text
+  meter.style.fontFeatureSettings = '"calt" 0,"ss01" 0'
+  const base = meter.getBoundingClientRect().width
+  meter.style.fontFeatureSettings = `"calt" 0,"${feature}" 1`
+  const delta = meter.getBoundingClientRect().width - base
+  meter.textContent = ""
+  return delta
+}
+const result = document.querySelector('output')
+const model = document.querySelector('#model')
+let pending, revision = 0
+const humanFlags = {rank: 0.0, font: 0.0, conservative: 0.0}
+function showRisk() {
+  const rate = humanFlags[model.value]
+  document.querySelector('#risk').textContent = rate
+    ? 'This mode flagged ' + rate + '% of human passages in our verification.'
+    : 'This mode flagged none of the human passages in our verification.'
+}
+model.onchange = () => { showRisk(); updateScore() }
+showRisk()
+function updateScore() {
+  const current = ++revision
+  clearTimeout(pending)
+  pending = setTimeout(async () => {
+    await document.fonts.ready
+    if (current !== revision) return
+    const words = box.innerText.trim().split(/\s+/,161)
+    if (words.length < 45) {
+      result.textContent = 'Paste 45+ words for a style check.'
+      return
+    }
+    const suffix = words.length > 160 ? '  · first 160 words' : ''
+    const text = cleanPassage(box.innerText)
+    if (text.length > 8000 || text.split(' ').length < 40 || !document.fonts.check('16px Cliche') || scoreDocument('o') === 0) {
+      result.textContent = 'Checagem de estilo indisponível para este trecho.'
+      return
+    }
+    const conservative = model.value === 'conservative'
+    const font = model.value === 'font'
+    const score = scoreDocument(text, font ? 'ss01' : conservative ? 'ss02' : 'ss03')
+    const label = score >= (font ? fontCutoff : conservative ? conservativeCutoff : rankCutoff) ? 'Strong AI-style signal' : 'No strong AI-style signal'
+    result.textContent = (conservative ? 'Conservative · ' : font ? 'Sensitive · ' : '') + label + suffix
+  }, 150)
+}
+function select(index) {
+  updateScore()
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',i===index))
+}
+buttons.forEach((button,i)=>button.onclick=()=>{box.textContent=samples[i];select(i)})
+box.oninput=()=>select(-1)
+document.querySelector('#erase').onclick=()=>{box.textContent='';select(-1);box.focus()}
+buttons[0].click()
+</script>
+</html>
